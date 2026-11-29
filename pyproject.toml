@@ -22,7 +22,7 @@ Homepage = "https://github.com/karlicoss/rexport"
 
 
 [project.optional-dependencies]
-dal = ["koncurrent"]
+dal = ["koncurrent>=0.3.20261128"]
 export = [
     "praw",  # reddit API
 ]
